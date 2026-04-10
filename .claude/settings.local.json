@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /c/repositories/INTEGRADOR_RH/*.props /c/repositories/INTEGRADOR_RH/*.targets)",
+      "Bash(npm --version)",
+      "Bash(dotnet build:*)",
+      "Bash(rm -f package-lock.json)",
+      "Bash(npm install:*)",
+      "Bash(npm audit:*)"
+    ]
+  }
+}

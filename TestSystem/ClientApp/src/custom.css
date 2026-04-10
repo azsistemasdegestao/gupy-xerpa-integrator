@@ -1,0 +1,33 @@
+/* Provide sufficient contrast against white background */
+a {
+  color: #0366d6;
+}
+
+body {
+    background-color: #808080;
+}
+
+.setupPanel {
+    background-color: #fff;
+    min-width: 450px;
+    width: fit-content;
+    margin: 50px auto;
+    display: block;
+    padding: 10px;
+    box-shadow: 2px 2px 3px 2px #0007;
+}
+
+    .setupPanel > div {
+        display: flex;
+        flex-direction: column;
+    }
+
+    code {
+        color: #E01A76;
+    }
+
+.btn-primary {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
